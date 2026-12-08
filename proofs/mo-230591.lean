@@ -23,7 +23,7 @@ lemma tan1 (t : ℝ) : tangent (fun s : ℝ => fun _ : ℝ => s) t = fun _ => 1 
 end OMA.mo_230591_proof
 
 open OMA.mo_230591_proof OMA.S_mo_230591 in
-theorem OMA.disproof : ¬ type_of% @OMA.S_mo_230591.main := by
+theorem OMA.disproof : ¬ (type_of% @OMA.S_mo_230591.main) := by
   intro h
   have hc : ContDiff ℝ (⊤ : ℕ∞) (fun p : ℝ × ℝ => (fun s : ℝ => fun _ : ℝ => s) p.1 p.2) := by
     simpa using (contDiff_fst : ContDiff ℝ (⊤ : ℕ∞) (fun p : ℝ × ℝ => p.1))
