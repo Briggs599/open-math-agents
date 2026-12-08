@@ -44,3 +44,4 @@ theorem OMA.disproof : ¬ (type_of% @OMA.S_mo_230591.main) := by
     simp at this
   have := h _ hc emb hi 0 ht
   simp [energyDensity, tan1] at this
+
